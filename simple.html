@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>司美格鲁肽治疗脂肪性肝炎：中文简版摘要</title>
+<style>
+  :root {
+    --blue: #0072B2;
+    --green: #009E73;
+    --orange: #E69F00;
+    --pink: #CC79A7;
+    --sky: #56B4E9;
+    --bg: #FFFFFF;
+    --surface: #F8FAFC;
+    --border: #D9E2EC;
+    --ink: #1A202C;
+    --muted: #4A5568;
+    --radius: 8px;
+    --font: Arial, Helvetica, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { overflow-x: hidden; }
+  body {
+    font-family: var(--font);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 14px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  header.topbar {
+    border-bottom: 2px solid var(--blue);
+    padding: 16px 24px;
+  }
+  .topbar-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  .topbar h1 {
+    font-size: clamp(18px, 2.2vw, 22px);
+    line-height: 1.3;
+    margin-bottom: 4px;
+  }
+  .subtitle {
+    font-size: 13px;
+    color: var(--muted);
+  }
+  main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 18px 20px 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .kpi-card {
+    border: 1.5px solid var(--border);
+    border-left-width: 5px;
+    border-radius: var(--radius);
+    padding: 12px 14px;
+    background: var(--bg);
+  }
+  .kpi-card.blue { border-left-color: var(--blue); }
+  .kpi-card.green { border-left-color: var(--green); }
+  .kpi-card.orange { border-left-color: var(--orange); }
+  .kpi-card.pink { border-left-color: var(--pink); }
+  .kpi-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--muted);
+    letter-spacing: 0.02em;
+  }
+  .kpi-number {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-top: 2px;
+    font-variant-numeric: tabular-nums;
+  }
+  .kpi-card.blue .kpi-number { color: var(--blue); }
+  .kpi-card.green .kpi-number { color: #007A59; }
+  .kpi-card.orange .kpi-number { color: #9E6B00; }
+  .kpi-card.pink .kpi-number { color: #964B76; }
+  .kpi-detail {
+    font-size: 11.5px;
+    color: var(--muted);
+    margin-top: 4px;
+    line-height: 1.4;
+  }
+  .card {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+  }
+  .card-title {
+    font-size: 13.5px;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+  .anim-btn {
+    font-family: var(--font);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 6px;
+    border: 1.5px solid var(--border);
+    background: var(--bg);
+    color: var(--muted);
+    cursor: pointer;
+  }
+  .anim-btn:hover { border-color: var(--blue); color: var(--ink); }
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: flex-end;
+    margin-bottom: 10px;
+  }
+  .control-block {
+    flex: 1 1 280px;
+    min-width: 240px;
+  }
+  .control-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-size: 12.5px;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+  .control-value {
+    color: var(--blue);
+    font-variant-numeric: tabular-nums;
+  }
+  input[type="range"] {
+    width: 100%;
+    accent-color: var(--blue);
+    cursor: pointer;
+    height: 6px;
+  }
+  .ticks {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+  .seg-group {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+  }
+  .seg-btn {
+    font-family: var(--font);
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 6px;
+    border: 1.5px solid var(--border);
+    background: var(--bg);
+    color: var(--muted);
+    cursor: pointer;
+  }
+  .seg-btn[aria-pressed="true"] {
+    background: var(--blue);
+    border-color: var(--blue);
+    color: #FFFFFF;
+  }
+  .readout {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 22px;
+    padding: 8px 10px;
+    background: var(--surface);
+    border-left: 3px solid var(--blue);
+    border-radius: 0 5px 5px 0;
+    font-size: 12px;
+    margin-bottom: 8px;
+  }
+  .readout strong { font-variant-numeric: tabular-nums; }
+  svg.viz { width: 100%; height: auto; display: block; }
+  .diagram-wrap { max-width: 780px; margin: 0 auto; }
+  .two-col {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .note-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .note-list li {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.45;
+    padding-left: 10px;
+    border-left: 3px solid var(--sky);
+  }
+  .note-list li strong { color: var(--ink); }
+  .note-list li:nth-child(2) { border-left-color: var(--green); }
+  .note-list li:nth-child(3) { border-left-color: var(--orange); }
+  .note-list li:nth-child(4) { border-left-color: var(--pink); }
+  footer.site-footer {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 14px 20px 26px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  @media (max-width: 900px) {
+    .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 640px) {
+    header.topbar { padding: 14px; }
+    main { padding: 14px; }
+    .kpi-grid { grid-template-columns: 1fr; }
+    .two-col { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <h1>中国司美格鲁肽治疗脂肪性肝炎的机制模拟：肝脏结局、成本与筛查政策</h1>
+    <p class="subtitle">交互式摘要（简版）· 中国 MASH 治疗与筛查政策模拟（2026–2040）</p>
+  </div>
+</header>
+
+<main>
+  <div class="kpi-grid">
+    <div class="kpi-card blue">
+      <div class="kpi-label">中国符合条件人群</div>
+      <div class="kpi-number">804 万</div>
+      <div class="kpi-detail">MASLD 合并 F2/F3 期 MASH；95% 模拟区间 668–955 万</div>
+    </div>
+    <div class="kpi-card green">
+      <div class="kpi-label">10 年个体获益</div>
+      <div class="kpi-number" id="kpiCases">32.05</div>
+      <div class="kpi-detail">每千例起始治疗者 10 年减少的肝硬化病例</div>
+    </div>
+    <div class="kpi-card orange">
+      <div class="kpi-label">成本效果（终生，5% 贴现）</div>
+      <div class="kpi-number" id="kpiIcer">14,400 元/QALY</div>
+      <div class="kpi-detail" id="kpiIcerDetail">基准情形治疗 ICER（筛查前）</div>
+    </div>
+    <div class="kpi-card pink">
+      <div class="kpi-label">至 2040 年全国影响</div>
+      <div class="kpi-number" id="kpiNational">107,370</div>
+      <div class="kpi-detail" id="kpiNationalDetail">25% 覆盖下减少的肝硬化病例（中位数）</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;">
+      <div class="card-title" style="margin-bottom:0;">机制状态转移模型（年度周期 Markov 队列）</div>
+      <button type="button" class="anim-btn" id="btnPlayPause" aria-pressed="true" aria-label="暂停或播放状态转移动画">暂停</button>
+    </div>
+    <div class="diagram-wrap">
+      <svg id="markovSvg" class="viz" viewBox="0 0 680 285" role="img" aria-label="从 F0 到 F4 肝硬化、失代偿、HCC 与肝病相关死亡的状态转移图">
+        <defs>
+          <marker id="arrGrey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#999999"/>
+          </marker>
+          <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0072B2"/>
+          </marker>
+          <marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#009E73"/>
+          </marker>
+          <marker id="arrVerm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#D55E00"/>
+          </marker>
+        </defs>
+
+        <rect x="172" y="14" width="166" height="104" rx="10" fill="#009E73" fill-opacity="0.08" stroke="#009E73" stroke-width="1.5" stroke-dasharray="5 3"/>
+        <text x="255" y="32" text-anchor="middle" font-size="11.5" font-weight="700" fill="#009E73">司美格鲁肽 2.4 mg 靶向</text>
+        <text x="255" y="47" text-anchor="middle" font-size="10.5" font-weight="700" fill="#009E73">↑ 逆转 · ↓ 进展</text>
+
+        <path id="p_f0_f1" d="M 76 80 L 104 80" stroke="#0072B2" stroke-width="1.8" fill="none" marker-end="url(#arrBlue)"/>
+        <path id="p_f1_f0" d="M 104 94 L 76 94" stroke="#56B4E9" stroke-width="1.6" fill="none" marker-end="url(#arrBlue)"/>
+
+        <path id="p_f1_f2" d="M 156 80 L 184 80" stroke="#0072B2" stroke-width="1.8" fill="none" marker-end="url(#arrBlue)"/>
+        <path id="p_f2_f1" d="M 184 94 L 156 94" stroke="#009E73" stroke-width="2.2" fill="none" marker-end="url(#arrGreen)"/>
+
+        <path id="p_f2_f3" d="M 244 80 L 270 80" stroke="#009E73" stroke-width="2.2" fill="none" marker-end="url(#arrGreen)"/>
+        <path id="p_f3_f2" d="M 270 94 L 244 94" stroke="#009E73" stroke-width="2.2" fill="none" marker-end="url(#arrGreen)"/>
+
+        <path id="p_f3_f4" d="M 330 87 L 368 87" stroke="#009E73" stroke-width="2.2" fill="none" marker-end="url(#arrGreen)"/>
+
+        <path id="p_f3_hcc" d="M 300 112 Q 300 185 478 185" stroke="#CC79A7" stroke-width="1.6" stroke-dasharray="4 3" fill="none" marker-end="url(#arrVerm)"/>
+
+        <path id="p_f4_dec" d="M 464 74 L 502 52" stroke="#D55E00" stroke-width="1.8" fill="none" marker-end="url(#arrVerm)"/>
+        <path id="p_f4_hcc" d="M 442 114 L 494 162" stroke="#D55E00" stroke-width="1.8" fill="none" marker-end="url(#arrVerm)"/>
+        <path id="p_f4_death" d="M 416 114 Q 416 244 522 244" stroke="#999999" stroke-width="1.6" fill="none" marker-end="url(#arrGrey)"/>
+
+        <path id="p_dec_hcc" d="M 556 76 L 556 158" stroke="#D55E00" stroke-width="1.6" fill="none" marker-end="url(#arrVerm)"/>
+        <path id="p_dec_death" d="M 622 54 Q 658 54 658 244 L 642 244" stroke="#999999" stroke-width="1.6" fill="none" marker-end="url(#arrGrey)"/>
+        <path id="p_hcc_death" d="M 578 206 L 578 223" stroke="#999999" stroke-width="1.8" fill="none" marker-end="url(#arrGrey)"/>
+
+        <rect x="24" y="64" width="50" height="44" rx="7" fill="#FFFFFF" stroke="#0072B2" stroke-width="2"/>
+        <text x="49" y="91" text-anchor="middle" font-size="13" font-weight="700" fill="#1A202C">F0</text>
+
+        <rect x="106" y="64" width="50" height="44" rx="7" fill="#FFFFFF" stroke="#0072B2" stroke-width="2"/>
+        <text x="131" y="91" text-anchor="middle" font-size="13" font-weight="700" fill="#1A202C">F1</text>
+
+        <rect x="186" y="64" width="56" height="44" rx="7" fill="#FFFFFF" stroke="#009E73" stroke-width="2.5"/>
+        <text x="214" y="91" text-anchor="middle" font-size="13.5" font-weight="700" fill="#007A59">F2</text>
+
+        <rect x="272" y="64" width="56" height="44" rx="7" fill="#FFFFFF" stroke="#009E73" stroke-width="2.5"/>
+        <text x="300" y="91" text-anchor="middle" font-size="13.5" font-weight="700" fill="#007A59">F3</text>
+
+        <rect x="370" y="60" width="94" height="52" rx="7" fill="rgba(230,159,0,0.12)" stroke="#E69F00" stroke-width="2"/>
+        <text x="417" y="80" text-anchor="middle" font-size="12" font-weight="700" fill="#1A202C">F4</text>
+        <text x="417" y="94" text-anchor="middle" font-size="10" fill="#4A5568">代偿期</text>
+        <text x="417" y="106" text-anchor="middle" font-size="10" fill="#4A5568">肝硬化</text>
+
+        <rect x="504" y="30" width="118" height="44" rx="7" fill="rgba(213,94,0,0.10)" stroke="#D55E00" stroke-width="2"/>
+        <text x="563" y="56" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1A202C">失代偿</text>
+
+        <rect x="482" y="162" width="140" height="42" rx="7" fill="rgba(204,121,167,0.14)" stroke="#CC79A7" stroke-width="2"/>
+        <text x="552" y="187" text-anchor="middle" font-size="12" font-weight="700" fill="#1A202C">HCC</text>
+
+        <rect x="524" y="226" width="116" height="38" rx="7" fill="rgba(153,153,153,0.16)" stroke="#999999" stroke-width="2"/>
+        <text x="582" y="249" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1A202C">肝病相关死亡</text>
+
+        <g id="animDots"></g>
+      </svg>
+    </div>
+    <p class="subtitle" style="margin-top:8px;font-size:12px;">
+      司美格鲁肽 2.4 mg：↑ 逆转、↓ 进展；停药后患者保持已获阶段并按未治疗速率继续进展。
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="card-title">每 1,000 例起始治疗者累计减少肝硬化病例数（10 年）</div>
+    <div class="controls">
+      <div class="control-block">
+        <div class="control-label">
+          <span>隐含首年暴露周数</span>
+          <span class="control-value" id="exposureVal">26.25 周</span>
+        </div>
+        <input type="range" id="exposureSlider" min="20" max="50" step="0.25" value="26.25" aria-label="隐含首年暴露周数，范围 20 至 50 周">
+        <div class="ticks"><span>20 周</span><span>26.25</span><span>35 周</span><span>50 周</span></div>
+      </div>
+      <div class="control-block">
+        <div class="control-label"><span>覆盖目标（至 2040 年）</span></div>
+        <div class="seg-group" role="group" aria-label="覆盖目标选择">
+          <button type="button" class="seg-btn" data-cov="10" aria-pressed="false">10%</button>
+          <button type="button" class="seg-btn" data-cov="25" aria-pressed="true">25%</button>
+          <button type="button" class="seg-btn" data-cov="50" aria-pressed="false">50%</button>
+        </div>
+      </div>
+    </div>
+    <div class="readout">
+      <span>10 年减少肝硬化：<strong id="readoutCases">32.05 / 1,000</strong></span>
+      <span>ICER：<strong id="readoutIcer">14,400 元/QALY</strong></span>
+      <span>至 2040 年全国减少：<strong id="readoutNational">107,370 例</strong></span>
+    </div>
+    <svg id="cumChart" class="viz" viewBox="0 0 760 280" role="img" aria-label="每 1,000 例起始治疗者 10 年累计减少肝硬化病例数"></svg>
+    <p class="subtitle" id="lineChartSub" style="margin-top:8px;font-size:12px;">
+      基准情形（26.25 周）：第 10 年累计减少 32.05 例（95% 模拟区间 18.28–43.98）。
+    </p>
+  </div>
+
+  <div class="two-col">
+    <div class="card">
+      <div class="card-title">模型结构</div>
+      <ul class="note-list">
+        <li><strong>年度周期 Markov 队列：</strong>涵盖 F0–F4、失代偿、HCC 与肝病相关死亡。</li>
+        <li><strong>作用靶点：</strong>F2/F3 期的司美格鲁肽 2.4 mg 治疗（↑ 逆转、↓ 进展）。</li>
+        <li><strong>暴露映射：</strong>首年暴露周数由持续治疗曲线决定，联动获益与 ICER。</li>
+        <li><strong>不确定性：</strong>10,000 次配对 Monte Carlo 模拟给出 95% 模拟区间。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">外部锚点与自适应更新</div>
+      <ul class="note-list">
+        <li><strong>NHANES：</strong>MASLD 人群 8–&lt;12 kPa 窗口产出率 11.1%（95% CI 9.6–12.6）；非肥胖且无糖尿病者 5.0%。</li>
+        <li><strong>Medicare Part D：</strong>2024 年折合首年暴露 30.8 周，高于基准情形 26.25 周。</li>
+        <li><strong>自适应更新：</strong>序贯贝叶斯后验均值 28.0 周 → 每千人减少 35.8 例，ICER 15,233 元/QALY。</li>
+        <li><strong>五年预算：</strong>2024 年暴露水平下为 253.1 亿元（基准 227.7 亿元）。</li>
+      </ul>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  数据来源：CHESS-LiverHealth；ESSENCE；NHANES 2017–2018 与 2021–2022；Medicare Part D 2018–2024。模型：机制性年度周期 Markov 队列；10,000 次配对 Monte Carlo 模拟；CHEERS 2022 / ISPOR–SMDM。所有数字均为模型模拟结果。
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  const EXPOSURE_TABLE = [
+    { wk: 20, cases: 21.15, icer: 12248 },
+    { wk: 22, cases: 24.28, icer: 12816 },
+    { wk: 24, cases: 27.72, icer: 13493 },
+    { wk: 26, cases: 31.53, icer: 14290 },
+    { wk: 28, cases: 35.79, icer: 15223 },
+    { wk: 30, cases: 40.57, icer: 16319 },
+    { wk: 32, cases: 45.98, icer: 17614 },
+    { wk: 34, cases: 52.17, icer: 19159 },
+    { wk: 36, cases: 59.32, icer: 21026 },
+    { wk: 38, cases: 67.67, icer: 23321 },
+    { wk: 40, cases: 77.54, icer: 26202 },
+    { wk: 42, cases: 89.35, icer: 29919 },
+    { wk: 44, cases: 103.69, icer: 34884 },
+    { wk: 46, cases: 121.31, icer: 41838 },
+    { wk: 48, cases: 143.25, icer: 52232 },
+    { wk: 50, cases: 170.90, icer: 69308 }
+  ];
+
+  const BASE_CASE = { wk: 26.25, cases: 32.05, siLow: 18.28, siHigh: 43.98, icer: 14400 };
+  const COVERAGE_DATA = {
+    10: { pct: 10, averted: 42948 },
+    25: { pct: 25, averted: 107370 },
+    50: { pct: 50, averted: 214739 }
+  };
+
+  const state = { exposureWk: 26.25, coverage: 25 };
+
+  function interpolateExposure(wk) {
+    if (Math.abs(wk - BASE_CASE.wk) < 0.001) {
+      return { cases: BASE_CASE.cases, icer: BASE_CASE.icer, isBase: true };
+    }
+    for (let i = 0; i < EXPOSURE_TABLE.length - 1; i++) {
+      const a = EXPOSURE_TABLE[i];
+      const b = EXPOSURE_TABLE[i + 1];
+      if (wk >= a.wk && wk <= b.wk) {
+        const t = (wk - a.wk) / (b.wk - a.wk);
+        return {
+          cases: a.cases + t * (b.cases - a.cases),
+          icer: Math.round(a.icer + t * (b.icer - a.icer)),
+          isBase: false
+        };
+      }
+    }
+    const last = EXPOSURE_TABLE[EXPOSURE_TABLE.length - 1];
+    return { cases: last.cases, icer: last.icer, isBase: false };
+  }
+
+  function renderCumulativeChart(exp) {
+    const svg = document.getElementById('cumChart');
+    svg.innerHTML = '';
+    const ns = 'http://www.w3.org/2000/svg';
+    function el(tag, attrs) {
+      const node = document.createElementNS(ns, tag);
+      Object.keys(attrs).forEach(k => node.setAttribute(k, attrs[k]));
+      svg.appendChild(node);
+      return node;
+    }
+
+    const padL = 56, padR = 24, padT = 22, padB = 38;
+    const W = 760 - padL - padR;
+    const H = 280 - padT - padB;
+    const shape = y => Math.pow(y / 10, 1.35);
+    const maxVal = Math.max(50, Math.ceil((Math.max(exp.cases, BASE_CASE.siHigh) * 1.12) / 10) * 10);
+    const xOf = yr => padL + (yr / 10) * W;
+    const yOf = val => padT + H - (val / maxVal) * H;
+
+    for (let i = 0; i <= 5; i++) {
+      const v = (maxVal / 5) * i;
+      const y = yOf(v);
+      el('line', { x1: padL, y1: y, x2: padL + W, y2: y, stroke: '#E2E8F0', 'stroke-width': 1 });
+      el('text', { x: padL - 8, y: y + 4, 'text-anchor': 'end', 'font-size': 11, fill: '#4A5568' }).textContent = Math.round(v);
+    }
+    for (let yr = 0; yr <= 10; yr += 2) {
+      const x = xOf(yr);
+      el('line', { x1: x, y1: padT, x2: x, y2: padT + H, stroke: '#F1F5F9', 'stroke-width': 1 });
+      el('text', { x: x, y: padT + H + 18, 'text-anchor': 'middle', 'font-size': 11, fill: '#4A5568' }).textContent = '第 ' + yr + ' 年';
+    }
+
+    el('line', { x1: padL, y1: padT, x2: padL, y2: padT + H, stroke: '#999999', 'stroke-width': 1.2 });
+    el('line', { x1: padL, y1: padT + H, x2: padL + W, y2: padT + H, stroke: '#999999', 'stroke-width': 1.2 });
+    el('text', {
+      x: 17, y: padT + H / 2, 'text-anchor': 'middle', 'font-size': 11, 'font-weight': 700, fill: '#1A202C',
+      transform: `rotate(-90 17 ${padT + H / 2})`
+    }).textContent = '每千人减少病例数';
+
+    if (exp.isBase) {
+      const upper = [], lower = [];
+      for (let yr = 0; yr <= 10; yr++) {
+        upper.push(`${xOf(yr)},${yOf(BASE_CASE.siHigh * shape(yr))}`);
+        lower.unshift(`${xOf(yr)},${yOf(BASE_CASE.siLow * shape(yr))}`);
+      }
+      el('polygon', { points: upper.concat(lower).join(' '), fill: '#56B4E9', 'fill-opacity': 0.25 });
+      document.getElementById('lineChartSub').textContent =
+        '基准情形（26.25 周）：第 10 年累计减少 32.05 例（95% 模拟区间：18.28–43.98）。';
+    } else {
+      let ref = '';
+      for (let yr = 0; yr <= 10; yr++) {
+        ref += `${yr === 0 ? 'M' : 'L'} ${xOf(yr)} ${yOf(BASE_CASE.cases * shape(yr))} `;
+      }
+      el('path', { d: ref.trim(), fill: 'none', stroke: '#999999', 'stroke-width': 1.6, 'stroke-dasharray': '5 4' });
+      document.getElementById('lineChartSub').textContent =
+        `所选暴露（${state.exposureWk.toFixed(2).replace(/\.00$/, '.0')} 周）：第 10 年累计减少 ${exp.cases.toFixed(2)} 例；基准情形 32.05（虚线）。`;
+    }
+
+    let d = '';
+    for (let yr = 0; yr <= 10; yr++) {
+      d += `${yr === 0 ? 'M' : 'L'} ${xOf(yr)} ${yOf(exp.cases * shape(yr))} `;
+    }
+    el('path', { d: d.trim(), fill: 'none', stroke: '#0072B2', 'stroke-width': 2.8, 'stroke-linejoin': 'round' });
+
+    for (let yr = 0; yr <= 10; yr++) {
+      el('circle', {
+        cx: xOf(yr), cy: yOf(exp.cases * shape(yr)), r: yr === 10 ? 5.5 : 3.5,
+        fill: yr === 10 ? '#009E73' : '#0072B2', stroke: '#FFFFFF', 'stroke-width': 1.5
+      });
+    }
+    el('text', {
+      x: xOf(10) - 6, y: yOf(exp.cases) - 10, 'text-anchor': 'end', 'font-size': 12, 'font-weight': 700, fill: '#007A59'
+    }).textContent = `${exp.cases.toFixed(2)} / 1,000`;
+  }
+
+  function updateAll() {
+    const exp = interpolateExposure(state.exposureWk);
+    const cov = COVERAGE_DATA[state.coverage];
+
+    document.getElementById('exposureSlider').value = state.exposureWk;
+    document.getElementById('exposureVal').textContent = state.exposureWk.toFixed(2).replace(/\.00$/, '.0') + ' 周';
+    document.getElementById('readoutCases').textContent = `${exp.cases.toFixed(2)} / 1,000`;
+    document.getElementById('readoutIcer').textContent = `${exp.icer.toLocaleString()} 元/QALY`;
+    document.getElementById('readoutNational').textContent = `${cov.averted.toLocaleString()} 例`;
+    document.getElementById('kpiCases').textContent = exp.cases.toFixed(2);
+    document.getElementById('kpiIcer').textContent = `${exp.icer.toLocaleString()} 元/QALY`;
+    document.getElementById('kpiIcerDetail').textContent = exp.isBase
+      ? '基准情形治疗 ICER（筛查前）'
+      : `按 ${state.exposureWk.toFixed(2).replace(/\.00$/, '.0')} 周插值的治疗 ICER（筛查前）`;
+    document.getElementById('kpiNational').textContent = cov.averted.toLocaleString();
+    document.getElementById('kpiNationalDetail').textContent =
+      `${cov.pct}% 覆盖下减少的肝硬化病例（中位数）`;
+
+    document.querySelectorAll('.seg-btn').forEach(b => {
+      b.setAttribute('aria-pressed', Number(b.dataset.cov) === state.coverage ? 'true' : 'false');
+    });
+
+    renderCumulativeChart(exp);
+  }
+
+  document.getElementById('exposureSlider').addEventListener('input', e => {
+    state.exposureWk = parseFloat(e.target.value);
+    updateAll();
+  });
+  document.querySelectorAll('.seg-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.coverage = Number(btn.dataset.cov);
+      updateAll();
+    });
+  });
+
+  /* ===== 状态转移流动圆点 ===== */
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let playing = !reduceMotion;
+  const FLOW_SPECS = [
+    { id: 'p_f0_f1', color: '#0072B2', speed: 0.35, offset: 0.0 },
+    { id: 'p_f1_f0', color: '#56B4E9', speed: 0.28, offset: 0.5 },
+    { id: 'p_f1_f2', color: '#0072B2', speed: 0.35, offset: 0.2 },
+    { id: 'p_f2_f1', color: '#009E73', speed: 0.45, offset: 0.1 },
+    { id: 'p_f2_f3', color: '#009E73', speed: 0.30, offset: 0.4 },
+    { id: 'p_f3_f2', color: '#009E73', speed: 0.45, offset: 0.7 },
+    { id: 'p_f3_f4', color: '#009E73', speed: 0.26, offset: 0.3 },
+    { id: 'p_f3_hcc', color: '#CC79A7', speed: 0.16, offset: 0.2 },
+    { id: 'p_f4_dec', color: '#D55E00', speed: 0.32, offset: 0.0 },
+    { id: 'p_f4_hcc', color: '#D55E00', speed: 0.28, offset: 0.5 },
+    { id: 'p_f4_death', color: '#999999', speed: 0.18, offset: 0.4 },
+    { id: 'p_dec_hcc', color: '#D55E00', speed: 0.25, offset: 0.1 },
+    { id: 'p_dec_death', color: '#999999', speed: 0.22, offset: 0.6 },
+    { id: 'p_hcc_death', color: '#999999', speed: 0.40, offset: 0.3 }
+  ];
+  const ns = 'http://www.w3.org/2000/svg';
+  const dotsContainer = document.getElementById('animDots');
+  const flowDots = FLOW_SPECS.map(spec => {
+    const pathEl = document.getElementById(spec.id);
+    const len = pathEl.getTotalLength();
+    const dot = document.createElementNS(ns, 'circle');
+    dot.setAttribute('r', '3.2');
+    dot.setAttribute('fill', spec.color);
+    dot.setAttribute('stroke', '#FFFFFF');
+    dot.setAttribute('stroke-width', '0.8');
+    dotsContainer.appendChild(dot);
+    return { pathEl, len, dot, speed: spec.speed, phase: spec.offset };
+  });
+  flowDots.forEach(item => {
+    const pt = item.pathEl.getPointAtLength(item.phase * item.len);
+    item.dot.setAttribute('cx', pt.x.toFixed(1));
+    item.dot.setAttribute('cy', pt.y.toFixed(1));
+  });
+  const btnPlayPause = document.getElementById('btnPlayPause');
+  function syncPlayButton() {
+    btnPlayPause.textContent = playing ? '暂停' : '播放';
+    btnPlayPause.setAttribute('aria-pressed', playing ? 'true' : 'false');
+  }
+  syncPlayButton();
+  btnPlayPause.addEventListener('click', () => {
+    playing = !playing;
+    syncPlayButton();
+  });
+  let lastTs = null;
+  function stepAnimation(ts) {
+    if (lastTs === null) lastTs = ts;
+    const dt = Math.min(0.05, (ts - lastTs) / 1000);
+    lastTs = ts;
+    if (playing) {
+      flowDots.forEach(item => {
+        item.phase = (item.phase + dt * item.speed) % 1;
+        const pt = item.pathEl.getPointAtLength(item.phase * item.len);
+        item.dot.setAttribute('cx', pt.x.toFixed(1));
+        item.dot.setAttribute('cy', pt.y.toFixed(1));
+      });
+    }
+    requestAnimationFrame(stepAnimation);
+  }
+  requestAnimationFrame(stepAnimation);
+
+  updateAll();
+})();
+</script>
+</body>
+</html>
